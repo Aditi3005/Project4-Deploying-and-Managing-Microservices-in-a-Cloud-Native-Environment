@@ -5,6 +5,13 @@ Overview
 This project demonstrates how a monolithic application can be migrated into a microservices architecture and deployed using Kubernetes best practices.
 Each service is containerized using Docker and deployed on a Kubernetes cluster using Minikube.
 
+- Microservices architecture implemented using Docker and Kubernetes
+  
+- HPA used for autoscaling
+  
+- Persistent Volume configured for storage  
+
+
 
 🎯 Objectives
 
